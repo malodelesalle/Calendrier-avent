@@ -13,7 +13,7 @@
   <title>Calendrier de l'Avent</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -38,7 +38,7 @@
     <footer>
       <div class="progression" aria-hidden="true"><div class="progression-barre" id="barre"></div></div>
       <p id="progression-texte"></p>
-      <button class="bouton-acces" id="bouton-acces" type="button">🔒 Accès à toutes les cases</button>
+      <button class="bouton-acces" id="bouton-acces" type="button">Accès à toutes les cases</button>
     </footer>
   </main>
 
@@ -48,7 +48,6 @@
     <article class="carte">
       <button class="fermer" id="fermer" aria-label="Fermer">×</button>
       <p class="carte-date" id="carte-date"></p>
-      <div class="carte-icone" id="carte-icone"></div>
       <h2 id="carte-titre"></h2>
       <img id="carte-image" alt="" hidden>
       <p class="carte-texte" id="carte-texte"></p>
@@ -59,7 +58,6 @@
   <dialog id="fenetre-code">
     <form class="carte carte-code" id="form-code">
       <button class="fermer" id="fermer-code" type="button" aria-label="Fermer">×</button>
-      <div class="carte-icone">🔑</div>
       <h2>Accès à toutes les cases</h2>
       <p class="carte-texte">Entre le code pour débloquer toutes les cases.</p>
       <input id="code" type="password" inputmode="numeric" autocomplete="off" maxlength="12" aria-label="Code d'accès" placeholder="Code">

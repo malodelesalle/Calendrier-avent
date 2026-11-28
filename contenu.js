@@ -4,38 +4,117 @@
  * C'est le seul fichier à modifier pour remplir les cases.
  *
  * Chaque case peut avoir :
- *   icone : un emoji affiché dans la case une fois ouverte
- *   titre : le titre de la surprise
- *   texte : le message (les retours à la ligne sont conservés)
+ *   titre : le titre (ici, la référence de l'évangile)
+ *   texte : le texte (les retours à la ligne sont conservés,
+ *           les numéros de verset sont affichés en petit automatiquement)
  *   image : (facultatif) chemin d'une image, ex. "images/jour1.jpg"
- *   lien  : (facultatif) { url: "https://...", texte: "Écouter la chanson" }
+ *   lien  : (facultatif) { url: "https://...", texte: "Écouter" }
+ *
+ * Les textes sont entre accents graves ` ` : on peut donc y mettre
+ * des guillemets et des apostrophes sans souci.
  */
 
 const ANNEE = 2026;
 
 const CASES = {
-  1:  { icone: "🎁", titre: "Case n°1",  texte: "Le contenu de cette case arrive bientôt…" },
-  2:  { icone: "⭐", titre: "Case n°2",  texte: "Le contenu de cette case arrive bientôt…" },
-  3:  { icone: "🍪", titre: "Case n°3",  texte: "Le contenu de cette case arrive bientôt…" },
-  4:  { icone: "❄️", titre: "Case n°4",  texte: "Le contenu de cette case arrive bientôt…" },
-  5:  { icone: "🕯️", titre: "Case n°5",  texte: "Le contenu de cette case arrive bientôt…" },
-  6:  { icone: "🎅", titre: "Case n°6",  texte: "Le contenu de cette case arrive bientôt…" },
-  7:  { icone: "🦌", titre: "Case n°7",  texte: "Le contenu de cette case arrive bientôt…" },
-  8:  { icone: "🔔", titre: "Case n°8",  texte: "Le contenu de cette case arrive bientôt…" },
-  9:  { icone: "🧦", titre: "Case n°9",  texte: "Le contenu de cette case arrive bientôt…" },
-  10: { icone: "☕", titre: "Case n°10", texte: "Le contenu de cette case arrive bientôt…" },
-  11: { icone: "🎶", titre: "Case n°11", texte: "Le contenu de cette case arrive bientôt…" },
-  12: { icone: "⛄", titre: "Case n°12", texte: "Le contenu de cette case arrive bientôt…" },
-  13: { icone: "🍫", titre: "Case n°13", texte: "Le contenu de cette case arrive bientôt…" },
-  14: { icone: "🎄", titre: "Case n°14", texte: "Le contenu de cette case arrive bientôt…" },
-  15: { icone: "🧣", titre: "Case n°15", texte: "Le contenu de cette case arrive bientôt…" },
-  16: { icone: "✨", titre: "Case n°16", texte: "Le contenu de cette case arrive bientôt…" },
-  17: { icone: "🍊", titre: "Case n°17", texte: "Le contenu de cette case arrive bientôt…" },
-  18: { icone: "📜", titre: "Case n°18", texte: "Le contenu de cette case arrive bientôt…" },
-  19: { icone: "🎀", titre: "Case n°19", texte: "Le contenu de cette case arrive bientôt…" },
-  20: { icone: "🌟", titre: "Case n°20", texte: "Le contenu de cette case arrive bientôt…" },
-  21: { icone: "🍬", titre: "Case n°21", texte: "Le contenu de cette case arrive bientôt…" },
-  22: { icone: "🏠", titre: "Case n°22", texte: "Le contenu de cette case arrive bientôt…" },
-  23: { icone: "🛷", titre: "Case n°23", texte: "Le contenu de cette case arrive bientôt…" },
-  24: { icone: "🎄", titre: "Joyeux réveillon !", texte: "Le contenu de cette case arrive bientôt…" },
+  1: {
+    titre: "Luc 10, 21-24",
+    texte: `21 Au même moment, il tressaillit de joie sous l'action de l'Esprit-Saint, et il dit: " Je vous bénis, ô Père, Seigneur du ciel et de la terre, de ce que vous avez caché ces choses aux sages et aux prudents, et les avez révélées aux petits enfants. Oui, je vous bénis, ô Père, de ce qu'il vous a plu ainsi. 22 Toutes choses m'ont été données par mon Père; et personne ne sait ce qu'est le Fils, si ce n'est le Père, et ce qu'est le Père, si ce n'est le Fils, et celui à qui le Fils veut bien le révéler. " 23 Et se tournant vers ses disciples, il leur dit en particulier: " Heureux les yeux qui voient ce que vous voyez! 24 Car, je vous le dis, beaucoup de prophètes et de rois ont désiré voir ce que vous voyez, et ne l'ont pas vu, entendre ce que vous entendez, et ne l'ont pas entendu. "`,
+  },
+  2: {
+    titre: "Matthieu 15, 29-37",
+    texte: `29 Jésus quitta ces lieux et vint près de la mer de Galilée. Étant monté sur la montagne, il s'y assit. 30 Et de grandes troupes de gens s'approchèrent de lui, ayant avec eux des boiteux, des aveugles, des sourds-muets, des estropiés et beaucoup d'autres malades. Ils les mirent à ses pieds, et il les guérit; 31 de sorte que la multitude était dans l'admiration, en voyant les muets parler, les estropiés guéris, les boiteux marcher, les aveugles voir, et elle glorifiait le Dieu d'Israël. 32 Cependant Jésus, ayant appelé ses disciples, leur dit: " J'ai compassion de cette foule; car voilà déjà trois jours qu'ils restent près de moi, et ils n'ont rien à manger. Je ne veux pas les renvoyer à jeun, de peur que les forces ne leur manquent en chemin. " 33 Les disciples lui dirent: " Où trouver dans un désert assez de pains pour rassasier une si grande foule? " 34 Jésus leur demanda: " Combien avez-vous de pains? " " Sept, lui dirent-ils, et quelques petits poissons. " 35 Alors il fit asseoir la foule par terre, 36 prit les sept pains et les poissons, et, ayant rendu grâces, il les rompit et les donna à ses disciples, et ceux-ci au peuple. 37 Tous mangèrent et furent rassasiés, et des morceaux qui restaient, on emporta sept corbeilles pleines.`,
+  },
+  3: {
+    titre: "Matthieu 7, 21.24-27",
+    texte: `21 Ce ne sont pas tous ceux qui me disent: Seigneur, Seigneur, qui entreront dans le royaume des cieux, mais bien celui qui fait la volonté de mon Père qui est dans les cieux.
+24 Tout homme donc qui entend ces paroles que je viens de dire, et les met en pratique, sera comparé à un homme sage, qui a bâti sa maison sur la pierre. 25 La pluie est tombée, les torrents sont venus, les vents ont soufflé et se sont déchaînés contre cette maison, et elle n'a pas été renversée, car elle était fondée sur la pierre. 26 Mais quiconque entend ces paroles que je dis, et ne les met pas en pratique, sera semblable à un insensé qui a bâti sa maison sur le sable. 27 La pluie est tombée, les torrents sont venus, les vents ont soufflé et ont battu cette maison, et elle a été renversée, et grande a été sa ruine. "`,
+  },
+  4: {
+    titre: "Matthieu 9, 27-31",
+    texte: `27 Comme Jésus poursuivait sa route, deux aveugles se mirent à le suivre, en disant à haute voix: " Fils de David, ayez pitié de nous. " 28 Lorsqu'il fut entré dans la maison, les aveugles s'approchèrent de lui, et Jésus leur dit: " Croyez-vous que je puisse faire cela? " Ils lui dirent: " Oui, Seigneur. " 29 Alors il toucha leurs yeux en disant: " Qu'il vous soit fait selon votre foi. " 30 Aussitôt leurs yeux furent ouverts, et Jésus leur dit d'un ton sévère: " Prenez garde que personne ne le sache. " 31 Mais, s'en étant allés, ils publièrent ses louanges dans tout le pays.`,
+  },
+  5: {
+    titre: "Matthieu 9, 35 – 10, 1.5a.6-8",
+    texte: `35 Et Jésus parcourait toutes les villes et les bourgades, enseignant dans les synagogues, prêchant l'Évangile du royaume, et guérissant toute maladie et toute infirmité. 36 Or, en voyant cette multitude d'hommes, il fut ému de compassion pour eux, parce qu'ils étaient harassés et abattus, comme des brebis sans pasteur. 37 Alors il dit à ses disciples: " La moisson est grande, mais les ouvriers sont en petit nombre. 38 Priez donc le maître de la moisson d'envoyer des ouvriers à sa moisson. "
+1 Puis, ayant appelé ses douze disciples, il leur donna pouvoir sur les esprits impurs, afin de les chasser et de guérir toute maladie et toute infirmité.
+5 Tels sont les douze que Jésus envoya, après leur avoir donné ses instructions: 6 Allez plutôt aux brebis perdues de la maison d'Israël. 7 Partout, sur votre chemin, annoncez que le royaume des cieux est proche. 8 Guérissez les malades, ressuscitez les morts, purifiez les lépreux, chassez les démons: vous avez reçu gratuitement, donnez gratuitement.`,
+  },
+  6: {
+    titre: "Marc 1, 1-8",
+    texte: `1 Commencement de l'Évangile de Jésus-Christ, Fils de Dieu. 2 Selon ce qui est écrit dans le prophète Isaïe: " Voilà que j'envoie mon messager devant vous, pour vous frayer le chemin. 3 Une voix crie dans le désert: Préparez le chemin du Seigneur, aplanissez ses sentiers. " 4 Jean parut, baptisant dans le désert, et prêchant le baptême de pénitence pour la rémission des péchés. 5 Tout le pays de Judée et tous les habitants de Jérusalem venaient à lui, et, confessant leurs péchés, ils recevaient de lui le baptême dans le fleuve du Jourdain. 6 Or, Jean était vêtu de poils de chameau; il avait autour de ses reins une ceinture de cuir, et se nourrissait de sauterelles et de miel sauvage. Et il prêchait ainsi: 7 " Il vient après moi, celui qui est plus puissant que moi, et je ne suis pas digne de délier, en me baissant, les cordons de sa chaussure. 8 Moi, je vous ai baptisés dans l'eau, mais lui vous baptisera dans le Saint-Esprit. "`,
+  },
+  7: {
+    titre: "Luc 5, 17-26",
+    texte: `17 Un jour qu'il enseignait, il y avait là, assis autour de lui, des Pharisiens et des docteurs de la Loi, venus de tous les villages de la Galilée, ainsi que de la Judée et de Jérusalem, et la puissance du Seigneur se manifestait par des guérisons. 18 Et voilà que des gens, portant sur un lit un homme paralysé, cherchaient à le faire entrer et à le mettre devant lui. 19 Et n'en trouvant pas le moyen à cause de la foule, ils montèrent sur le toit et, à travers les tuiles, descendirent le malade avec sa couchette au milieu de tous, devant Jésus. 20 Voyant leur foi, il dit: " Homme, tes péchés te sont remis. " 21 Alors les Scribes et les Pharisiens se mirent à raisonner et à dire: " Qui est celui-ci qui profère des blasphèmes? Qui peut remettre les péchés, si ce n'est Dieu seul? " 22 Jésus, connaissant leurs pensées, prit la parole et leur dit: " Quelles pensées avez-vous en vos cœurs? 23 Lequel est le plus facile de dire: Tes péchés te sont remis, ou de dire: Lève-toi et marche? 24 Or, afin que vous sachiez que le Fils de l'homme a sur la terre le pouvoir de remettre les péchés: Je te le commande, dit-il au paralytique, lève-toi, prends ta couchette et va dans ta maison. " 25 A l'instant, celui-ci se leva devant eux, prit le lit sur lequel il était couché, et s'en alla dans sa maison en glorifiant Dieu. 26 Et tous étaient frappés de stupeur; ils glorifiaient Dieu, et, remplis de crainte, ils disaient: " Nous avons vu aujourd'hui des choses merveilleuses. "`,
+  },
+  8: {
+    titre: "Luc 1, 26-38",
+    texte: `26 Au sixième mois, l'ange Gabriel fut envoyé de Dieu dans une ville de Galilée appelée Nazareth, 27 auprès d'une vierge qui était fiancée à un homme de la maison de David, nommé Joseph, et le nom de la vierge était Marie. 28 L'ange étant entré où elle était, lui dit: " Je vous salue, pleine de grâce; le Seigneur est avec vous, vous êtes bénie entre les femmes. " 29 Marie l'ayant aperçu, fut troublée de ses paroles, et elle se demandait ce que pouvait signifier cette salutation. 30 L'ange lui dit: " Ne craignez point, Marie, car vous avez trouvé grâce devant Dieu. 31 Voici que vous concevrez en votre sein, et vous enfanterez un fils, et vous lui donnerez le nom de Jésus. 32 Il sera grand, on l'appellera le Fils du Très-Haut; le Seigneur Dieu lui donnera le trône de David son père; il règnera éternellement sur la maison de Jacob, 33 et son règne n'aura point de fin. " 34 Marie dit à l'ange: " Comment cela se fera-t-il, puisque je ne connais point d'homme? " 35 L'ange lui répondit: " L'Esprit-Saint viendra sur vous, et la vertu du Très-Haut vous couvrira de son ombre. C'est pourquoi l'être saint qui naîtra (de vous) sera appelé Fils de Dieu. 36 Déjà Elisabeth, votre parente, a conçu elle aussi, un fils dans sa vieillesse, et c'est actuellement son sixième mois, à elle que l'on appelle stérile: 37 car rien ne sera impossible à Dieu. " 38 Marie dit alors: " Voici la servante du Seigneur, qu'il me soit fait selon votre parole. " Et l'ange la quitta.`,
+  },
+  9: {
+    titre: "Matthieu 11, 28-30",
+    texte: `28 Venez à moi, vous tous qui êtes fatigués et ployez sous le fardeau, et je vous soulagerai. 29 Prenez sur vous mon joug, et recevez mes leçons, car je suis doux et humble de cœur; et vous trouverez le repos de vos âmes. 30 Car mon joug est doux et mon fardeau léger.`,
+  },
+  10: {
+    titre: "Matthieu 11, 11-15",
+    texte: `11 En vérité, je vous le dis, parmi les enfants des femmes, il n'en a point paru de plus grand que Jean-Baptiste; toutefois le plus petit dans le royaume des cieux est plus grand que lui. 12 Depuis les jours de Jean-Baptiste jusqu'à présent, le royaume des cieux est emporté de force, et les violents s'en emparent. 13 Car tous les Prophètes et la Loi ont prophétisé jusqu'à Jean. 14 Et si vous voulez le comprendre, lui-même est Elie qui doit venir. 15 Que celui qui a des oreilles entende!`,
+  },
+  11: {
+    titre: "Matthieu 11, 16-19",
+    texte: `16 A qui comparerai-je cette génération? Elle ressemble à des enfants assis dans la place publique, et qui crient à leurs compagnons: 17 Nous avons joué de la flûte, et vous n'avez point dansé; nous avons chanté une lamentation, et vous n'avez point frappé votre poitrine. 18 Jean est venu ne mangeant ni ne buvant, et ils disent: Il est possédé du démon; 19 le Fils de l'homme est venu mangeant et buvant, et ils disent: C'est un homme de bonne chère et un buveur de vin, un ami des publicains et des gens de mauvaise vie. Mais la Sagesse a été justifiée par ses enfants.`,
+  },
+  12: {
+    titre: "Matthieu 17, 10-13",
+    texte: `10 Ses disciples l'interrogèrent alors, et lui dirent: " Pourquoi donc les Scribes disent-ils qu'il faut qu'Elie vienne auparavant? " 11 Il leur répondit: " Elie doit venir, en effet, et rétablir toutes choses. 12 Mais je vous le dis, Elie est déjà venu; ils ne l'ont pas connu, et ils l'ont traité comme ils ont voulu: ils feront souffrir de même le Fils de l'homme. " 13 Les disciples comprirent alors qu'il leur avait parlé de Jean-Baptiste.`,
+  },
+  13: {
+    titre: "Jean 1, 6-8.19-28",
+    texte: `6 Il y eut un homme, envoyé de Dieu; son nom était Jean. 7 Celui-ci vint en témoignage, pour rendre témoignage à la lumière, afin que tous crussent par lui: 8 non que celui-ci fût la lumière, mais il avait à rendre témoignage à la lumière.
+19 Et voici le témoignage que rendit Jean, lorsque les Juifs envoyèrent de Jérusalem des prêtres et des lévites pour lui demander: " Qui êtes-vous? " 20 Il déclara, et ne le nia point; il déclara: " Je ne suis point le Christ. " 21 Et ils lui demandèrent: " Quoi donc! Etes-vous Elie? " Il dit: " Je ne le suis point — Etes-vous le prophète? " Il répondit: " Non. — 22 Qui êtes-vous donc, lui dirent-ils, afin que nous donnions une réponse à ceux qui nous ont envoyés. Que dites-vous de vous-même? " 23 Il répondit: " Je suis la voix de celui qui crie dans le désert: Aplanissez le chemin du Seigneur, comme l'a dit le prophète Isaïe. " 24 Or ceux qu'on lui avait envoyés étaient des Pharisiens. 25 Et ils l'interrogèrent, et lui dirent: " Pourquoi donc baptisez-vous, si vous n'êtes ni le Christ, ni Elie, ni le Prophète? " 26 Jean leur répondit: " Moi je baptise dans l'eau; mais au milieu de vous il y a quelqu'un que vous ne connaissez pas, 27 c'est celui qui vient après moi; je ne suis pas digne de délier la courroie de sa chaussure. " 28 Cela se passait à Béthanie, au delà du Jourdain, où Jean baptisait.`,
+  },
+  14: {
+    titre: "Matthieu 21, 23-27",
+    texte: `23 Étant entré dans le temple, comme il enseignait, les Princes des prêtres et les Anciens s'approchèrent de lui et lui dirent: " De quel droit faites-vous ces choses, et qui vous a donné ce pouvoir? " 24 Jésus leur répondit: " Je vous ferai, moi aussi, une question, et, si vous y répondez, je vous dirai de quel droit je fais ces choses: 25 Le baptême de Jean, d'où était-il? du ciel, ou des hommes? " Mais ils faisaient en eux-mêmes cette réflexion: 26 " Si nous répondons: Du ciel, il nous dira: Pourquoi donc n'avez-vous pas cru en lui? Et si nous répondons: Des hommes, nous avons à craindre le peuple: car tout le monde tient Jean pour un prophète. " 27 Ils répondirent à Jésus: " Nous ne savons. — Et moi, dit Jésus, je ne vous dis pas non plus de quel droit je fais ces choses. "`,
+  },
+  15: {
+    titre: "Matthieu 21, 28-32",
+    texte: `28 " Mais que vous en semble? Un homme avait deux fils; s'adressant au premier, il lui dit: Mon fils, va travailler aujourd'hui à ma vigne. 29 Celui-ci répondit: Je ne veux pas; mais ensuite, touché de repentir, il y alla. 30 Puis, s'adressant à l'autre, il lui fit le même commandement. Celui-ci répondit: J'y vais, seigneur; et il n'y alla point. 31 Lequel des deux a fait la volonté de son père? — Le premier, " lui dirent-ils. Alors Jésus: " Je vous le dis en vérité, les publicains et les courtisanes vous devancent dans le royaume de Dieu. 32 Car Jean est venu à vous dans la voie de la justice, et vous n'avez pas cru en lui; mais les publicains et les courtisanes ont cru en lui, et vous, qui avez vu cela, vous ne vous êtes pas encore repentis pour croire en lui.`,
+  },
+  16: {
+    titre: "Luc 7, 18b-23",
+    texte: `18 Les disciples de Jean lui ayant rapporté toutes ces choses, 19 il en appela deux, et les envoya vers Jésus pour lui dire: " Etes-vous celui qui doit venir, ou devons-nous en attendre un autre? " 20 Etant donc venus à lui: " Jean-Baptiste, lui dirent-ils, nous a envoyés vers vous pour vous demander: Etes-vous celui qui doit venir, ou devons-nous en attendre un autre? " 21 — A ce moment même, Jésus guérit un grand nombre de personnes affligées par la maladie, les infirmités, ou les esprits malins, et accorda la vue à plusieurs aveugles. — 22 Puis il répondit aux envoyés: " Allez rapporter à Jean ce que vous avez vu et entendu: les aveugles voient, les boiteux marchent, les lépreux sont purifiés, les sourds entendent, les morts ressuscitent, les pauvres sont évangélisés. 23 Heureux celui qui ne se scandalise pas en moi! "`,
+  },
+  17: {
+    titre: "Matthieu 1, 1-17",
+    texte: `1 Généalogie de Jésus-Christ, fils de David, fils d'Abraham. 2 Abraham engendra Isaac; Isaac engendra Jacob; Jacob engendra Juda et ses frères; 3 Juda, de Thamar, engendra Pharès et Zara; Pharès engendra Esron; Esron engendra Aram; 4 Aram engendra Aminadab; Aminadab engendra Naasson; Naasson engendra Salmon; 5 Salmon, de Rahab, engendra Booz; Booz, de Ruth, engendra Obed; Obed engendra Jessé; Jessé engendra le roi David. 6 David engendra Salomon, de celle qui fut la femme d'Urie; 7 Salomon engendra Roboam; Roboam engendra Abias; Abias engendra Asa; 8 Asa engendra Josaphat; Josaphat engendra Joram; Joram engendra Ozias; 9 Ozias engendra Joathan; Joathan engendra Achaz; Achaz engendra Ezéchias; 10 Ezéchias engendra Manassé; Manassé engendra Amon; Amon engendra Josias; 11 Josias engendra Jéchonias et ses frères, au temps de la déportation à Babylone. 12 Et après la déportation à Babylone, Jéchonias engendra Salathiel; Salathiel engendra Zorobabel; 13 Zorobabel engendra Abiud; Abiud engendra Eliacim; Eliacim engendra Azor; 14 Azor engendra Sadoc; Sadoc engendra Achim; Achim engendra Eliud; 15 Eliud engendra Eléazar; Eléazar engendra Mathan; Mathan engendra Jacob; 16 Et Jacob engendra Joseph, l'époux de Marie, de laquelle est né Jésus, qu'on appelle Christ. 17 Il y a donc en tout quatorze générations depuis Abraham jusqu'à David, quatorze générations depuis David jusqu'à la déportation à Babylone, quatorze générations depuis la déportation à Babylone jusqu'au Christ.`,
+  },
+  18: {
+    titre: "Matthieu 1, 18-24",
+    texte: `18 Or la naissance de Jésus-Christ arriva ainsi. Marie, sa mère, étant fiancée à Joseph, il se trouva, avant qu'ils eussent habité ensemble, qu'elle avait conçu par la vertu du Saint-Esprit. 19 Joseph, son mari, qui était un homme juste, ne voulant pas la diffamer, résolut de la renvoyer secrètement. 20 Comme il était dans cette pensée, voici qu'un ange du Seigneur lui apparut en songe, et lui dit: " Joseph, fils de David, ne craint point de prendre avec toi Marie ton épouse, car ce qui est formé en elle est l'ouvrage du Saint-Esprit. 21 Et elle enfantera un fils, et tu lui donneras le nom de Jésus; car il sauvera son peuple de ses péchés. " 22 Or tout cela arriva afin que fût accompli ce qu'avait dit le Seigneur par le prophète: 23 " Voici que la Vierge concevra et enfantera un fils; et on le nommera Emmanuel, " c'est à dire Dieu avec nous. 24 Réveillé de son sommeil, Joseph fit ce que l'ange du Seigneur lui avait commandé: il prit avec lui Marie son épouse.`,
+  },
+  19: {
+    titre: "Luc 1, 5-25",
+    texte: `5 Aux jours d'Hérode, roi de Judée, il y avait un prêtre, nommé Zacharie, de la classe d'Abia; et sa femme, qui était une des filles d'Aaron, s'appelait Elisabeth. 6 Tous deux étaient justes devant Dieu, marchant dans tous les commandements et ordonnances du Seigneur, d'une manière irréprochable. 7 Ils n'avaient point d'enfants, parce qu'Elisabeth était stérile, et ils étaient l'un et l'autre avancés en âge. 8 Or, pendant que Zacharie s'acquittait devant Dieu des fonctions sacerdotales, dans l'ordre de sa classe, 9 il fut désigné par le sort, selon la coutume observée par les prêtres, pour entrer dans le sanctuaire du Seigneur et y offrir l'encens. 10 Et toute la multitude du peuple était dehors en prière à l'heure de l'encens. 11 Mais un ange du Seigneur lui apparut, debout à droite de l'autel de l'encens. 12 Zacharie, en le voyant, fut troublé, et la crainte le saisit. 13 Mais l'ange lui dit: " Ne crains point, Zacharie, car ta prière a été exaucée; ta femme Elisabeth te donnera un fils que tu appelleras Jean. 14 Il sera pour toi un sujet de joie et d'allégresse, et beaucoup se réjouiront de sa naissance; 15 car il sera grand devant le Seigneur. Il ne boira ni vin, ni rien qui enivre, car il sera rempli de l'Esprit-Saint dès le sein de sa mère. 16 Il convertira beaucoup d'enfants d'Israël au Seigneur leur Dieu; 17 et lui-même marchera devant lui, dans l'esprit et la puissance d'Elie, pour ramener les cœurs des pères vers les enfants, et les indociles à la sagesse des justes, afin de préparer au Seigneur un peuple parfait. " 18 Zacharie dit à l'ange: " A quoi reconnaîtrai-je que cela sera? Car je suis vieux, et ma femme est avancée en âge. " 19 L'ange lui répondit: " Je suis Gabriel, qui me tiens devant Dieu; j'ai été envoyé pour te parler et t'annoncer cette heureuse nouvelle. 20 Et voici que tu seras muet et ne pourras parler jusqu'au jour où ces choses arriveront, parce que tu n'as pas cru à mes paroles, qui s'accompliront en leur temps. " 21 Cependant le peuple attendait Zacharie, et il s'étonnait qu'il demeurât si longtemps dans le sanctuaire. 22 Mais étant sorti, il ne pouvait leur parler, et ils comprirent qu'il avait eu une vision dans le sanctuaire, ce qu'il leur faisait entendre par signes; et il resta muet. 23 Quand les jours de son ministère furent accomplis, il s'en alla en sa maison. 24 Quelque temps après, Elisabeth, sa femme, conçut, et elle se tint cachée pendant cinq mois, disant: 25 " C'est une grâce que le Seigneur m'a faite, au jour où il m'a regardée pour ôter mon opprobre parmi les hommes. "`,
+  },
+  20: {
+    titre: "Luc 1, 26-38",
+    texte: `26 Au sixième mois, l'ange Gabriel fut envoyé de Dieu dans une ville de Galilée appelée Nazareth, 27 auprès d'une vierge qui était fiancée à un homme de la maison de David, nommé Joseph, et le nom de la vierge était Marie. 28 L'ange étant entré où elle était, lui dit: " Je vous salue, pleine de grâce; le Seigneur est avec vous, vous êtes bénie entre les femmes. " 29 Marie l'ayant aperçu, fut troublée de ses paroles, et elle se demandait ce que pouvait signifier cette salutation. 30 L'ange lui dit: " Ne craignez point, Marie, car vous avez trouvé grâce devant Dieu. 31 Voici que vous concevrez en votre sein, et vous enfanterez un fils, et vous lui donnerez le nom de Jésus. 32 Il sera grand, on l'appellera le Fils du Très-Haut; le Seigneur Dieu lui donnera le trône de David son père; il règnera éternellement sur la maison de Jacob, 33 et son règne n'aura point de fin. " 34 Marie dit à l'ange: " Comment cela se fera-t-il, puisque je ne connais point d'homme? " 35 L'ange lui répondit: " L'Esprit-Saint viendra sur vous, et la vertu du Très-Haut vous couvrira de son ombre. C'est pourquoi l'être saint qui naîtra (de vous) sera appelé Fils de Dieu. 36 Déjà Elisabeth, votre parente, a conçu elle aussi, un fils dans sa vieillesse, et c'est actuellement son sixième mois, à elle que l'on appelle stérile: 37 car rien ne sera impossible à Dieu. " 38 Marie dit alors: " Voici la servante du Seigneur, qu'il me soit fait selon votre parole. " Et l'ange la quitta.`,
+  },
+  21: {
+    titre: "Luc 1, 39-45",
+    texte: `39 En ces jours-là, Marie se levant, s'en alla en hâte au pays des montagnes, en une ville de Juda. 40 Et elle entra dans la maison de Zacharie, et salua Elisabeth. 41 Or, dès qu'Elisabeth eut entendu la salutation de Marie, l'enfant tressaillit dans son sein, et elle fut remplie du Saint-Esprit. 42 Et élevant la voix, elle s'écria: " Vous êtes bénie entre les femmes, et le fruit de vos entrailles est béni. 43 Et d'où m'est-il donné que la mère de mon Seigneur vienne à moi? 44 Car votre voix, lorsque vous m'avez saluée, n'a pas plus tôt frappé mes oreilles, que mon enfant a tressailli de joie dans mon sein. 45 Heureuse celle qui a cru! car elles seront accomplies les choses qui lui ont été dites de la part du Seigneur! "`,
+  },
+  22: {
+    titre: "Luc 1, 46-56",
+    texte: `46 Et Marie dit: " Mon âme glorifie le Seigneur. 47 Et mon esprit tressaille de joie en Dieu, mon Sauveur, 48 Parce qu'il a jeté les yeux sur la bassesse de sa servante. Voici, en effet, que désormais toutes les générations m'appelleront bienheureuse, 49 Parce qu'il a fait en moi de grandes choses, Celui qui est puissant, Et dont le nom est saint, 50 Et dont la miséricorde s'étend d'âge en âge, Sur ceux qui le craignent. 51 Il a déployé la force de son bras; Il a dissipé ceux qui s'enorgueillissaient dans les pensées de leur cœur; 52 Il a renversé de leur trône les potentats, Et il a élevé les petits; 53 Il a comblé de biens les affamés, Et les riches, il les a renvoyés les mains vides. 54 Il a pris soin d'Israël son serviteur, Se ressouvenant de sa miséricorde, 55 (Ainsi qu'il l'avait promis à nos pères) Envers Abraham et sa race, pour toujours. " 56 Marie demeura avec Elisabeth environ trois mois, et s'en retourna chez elle.`,
+  },
+  23: {
+    titre: "Luc 1, 57-66",
+    texte: `57 Cependant, le temps s'accomplit où Elisabeth devait enfanter, et elle mit au monde un fils. 58 Ses voisins et ses parents, ayant appris que le Seigneur avait signalé en elle sa miséricorde, se réjouissaient avec elle. 59 Le huitième jour, ils vinrent pour circoncire l'enfant, et ils le nommaient Zacharie d'après le nom de son père. 60 Mais sa mère, prenant la parole: " Non, dit-elle, mais il s'appellera Jean. " 61 Ils lui dirent: " Il n'y a personne dans votre famille qui soit appelé de ce nom. " 62 Et ils demandaient par signe à son père comment il voulait qu'on le nommât. 63 S'étant fait apporter une tablette, il écrivit: " Jean est son nom "; et tous furent dans l'étonnement. 64 Au même instant sa bouche s'ouvrit, sa langue se délia; et il parlait, bénissant Dieu. 65 La crainte s'empara de tous les habitants d'alentour, et partout dans les montagnes de la Judée, on racontait toutes ces merveilles. 66 Tous ceux qui en entendirent parler les recueillirent dans leur cœur, et ils disaient: " Que sera donc cet enfant? Car la main du Seigneur était avec lui. "`,
+  },
+  24: {
+    titre: "Luc 1, 67-79",
+    texte: `67 Et Zacharie, son père, fut rempli de l'Esprit-Saint, et il prophétisa, en disant: 68 " Béni soit le Seigneur, le Dieu d'Israël, Parce qu'il a visité et racheté son peuple. 69 Et qu'il a suscité une Force pour nous sauver, Dans la maison de David, son serviteur, 70 (Ainsi qu'il l'a promis par la bouche de ses saints, De ses prophètes, dès les temps anciens). 71 Pour nous sauver de nos ennemis Et du pouvoir de tous ceux qui nous haïssent. 72 Afin d'exercer sa miséricorde envers nos pères. Et de se souvenir de son pacte saint; 73 Selon le serment qu'il fit à Abraham, notre père, De nous accorder que, 74 sans crainte, Affranchis du pouvoir de nos ennemis, Nous le servions, 75 avec une sainteté et une justice Dignes de ses regards, tous les jours de notre vie. 76 Quant à toi, petit enfant, tu seras appelé prophète du Très-Haut, Car tu marcheras devant la face du Seigneur, Pour lui préparer les voies; 77 Pour apprendre à son peuple à reconnaître le salut Dans la rémission de leurs péchés: 78 Par l'effet de la tendre miséricorde de notre Dieu, Grâce à laquelle nous a visités, d'en haut, le Soleil levant, 79 Pour éclairer ceux qui sont assis dans les ténèbres et l'ombre de la mort, Pour diriger nos pas dans la voie de la paix. "`,
+  },
 };

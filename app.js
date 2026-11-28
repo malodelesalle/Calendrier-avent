@@ -59,8 +59,8 @@
 
   function majBoutonAcces() {
     boutonAcces.textContent = acces
-      ? "🔓 Toutes les cases sont débloquées · Reverrouiller"
-      : "🔒 Accès à toutes les cases";
+      ? "Toutes les cases sont débloquées · Reverrouiller"
+      : "Accès à toutes les cases";
   }
   function enregistrerAcces() {
     try { acces ? localStorage.setItem(CLE_ACCES, "oui") : localStorage.removeItem(CLE_ACCES); } catch (e) {}
@@ -71,7 +71,7 @@
     if (acces) {
       acces = false;
       enregistrerAcces();
-      toast("Les cases suivent à nouveau le calendrier 📅");
+      toast("Les cases suivent à nouveau le calendrier");
       return;
     }
     champCode.value = "";
@@ -85,7 +85,7 @@
       acces = true;
       enregistrerAcces();
       fenetreCode.close();
-      toast("Toutes les cases sont débloquées 🎉");
+      toast("Toutes les cases sont débloquées");
     } else {
       erreurCode.hidden = false;
       champCode.classList.remove("secoue");
@@ -100,7 +100,7 @@
 
   /* ---------- Construction de la grille ---------- */
   const grille = document.getElementById("grille");
-  const contenu = (n) => CASES[n] || { icone: "🎁", titre: `Case n°${n}`, texte: "" };
+  const contenu = (n) => CASES[n] || { titre: `Case n°${n}`, texte: "" };
 
   DISPOSITION.forEach(({ n, taille }, i) => {
     const b = document.createElement("button");
@@ -108,7 +108,7 @@
     b.dataset.jour = n;
     b.setAttribute("aria-label", `Case du ${n} décembre`);
     b.innerHTML = `
-      <span class="interieur"><small>${n}</small>${contenu(n).icone || "🎁"}</span>
+      <span class="interieur">${n}</span>
       <span class="porte">
         <span class="recto"><span class="numero">${n}</span></span>
         <span class="verso"></span>
@@ -129,8 +129,8 @@
       el.classList.add("secoue");
       const j = joursEntre(AUJ, dateCase(n));
       toast(j === 1
-        ? `Patience… cette case s'ouvre demain ! 🤫`
-        : `Patience… cette case s'ouvre le ${n} décembre (dans ${j} jours) 🤫`);
+        ? `Tu es une petite curieuse ! Patience… cette case s'ouvre demain !`
+        : `Tu es une petite curieuse ! Patience… cette case s'ouvre le ${n} décembre (dans ${j} jours)`);
       return;
     }
 
@@ -143,13 +143,20 @@
     setTimeout(() => afficher(n), 750);
   }
 
+  // Protège le texte (pour qu'il ne soit pas lu comme du code HTML),
+  // puis affiche les numéros de verset en petit : "21 Au même moment" → ²¹ Au même moment
+  function mettreEnForme(texte) {
+    const sur = texte.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    return sur.replace(/(^|\s)(\d{1,3})(?=\s)/gm, '$1<sup class="verset">$2</sup>');
+  }
+
   const fenetre = document.getElementById("fenetre");
   function afficher(n) {
     const c = contenu(n);
-    document.getElementById("carte-date").textContent = `${n} décembre`;
-    document.getElementById("carte-icone").textContent = c.icone || "🎁";
+    document.getElementById("carte-date").textContent = `${n === 1 ? "1er" : n} décembre`;
     document.getElementById("carte-titre").textContent = c.titre || "";
-    document.getElementById("carte-texte").textContent = c.texte || "";
+    document.getElementById("carte-texte").innerHTML = mettreEnForme(c.texte || "");
+    document.querySelector("#fenetre .carte").scrollTop = 0; // on repart du haut du texte
 
     const img = document.getElementById("carte-image");
     img.hidden = !c.image;
@@ -199,13 +206,13 @@
     const noel = dateCase(25);
     if (AUJ < debut) {
       const j = joursEntre(AUJ, debut);
-      el.textContent = j === 1 ? "Le calendrier s'ouvre demain ! 🎄" : `Le calendrier s'ouvre dans ${j} jours 🎄`;
+      el.textContent = j === 1 ? "Le calendrier s'ouvre demain !" : `Le calendrier s'ouvre dans ${j} jours`;
     } else if (AUJ >= noel) {
-      el.textContent = "Joyeux Noël ! 🎅";
+      el.textContent = "Joyeux Noël !";
     } else {
       const jour = AUJ.getDate();
       const reste = joursEntre(AUJ, noel);
-      const prefixe = ouvertes.has(jour) ? "" : "Ta case du jour t'attend ✨ · ";
+      const prefixe = ouvertes.has(jour) ? "" : "Ta case du jour t'attend · ";
       el.textContent = jour === 24
         ? `${prefixe}C'est le réveillon !`
         : `${prefixe}Plus que ${reste} dodos avant Noël`;
