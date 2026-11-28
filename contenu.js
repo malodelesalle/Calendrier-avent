@@ -7,6 +7,8 @@
  *   titre : le titre (ici, la référence de l'évangile)
  *   texte : le texte (les retours à la ligne sont conservés,
  *           les numéros de verset sont affichés en petit automatiquement)
+ *   bonus : (facultatif) le bonus à gratter, avec un texte ou une photo :
+ *           { titre: "...", texte: "..." }  ou  { titre: "...", image: "photos/xxx.jpg" }
  *   image : (facultatif) chemin d'une image, ex. "images/jour1.jpg"
  *   lien  : (facultatif) { url: "https://...", texte: "Écouter" }
  *
@@ -23,6 +25,7 @@ const CASES = {
   },
   2: {
     titre: "Matthieu 15, 29-37",
+    bonus: { titre: "Le savais-tu ? Finances publiques", texte: `Le mot « budget » vient du vieux français « bougette », une petite bourse en cuir. Il est passé en anglais, puis revenu en français.` },
     texte: `29 Jésus quitta ces lieux et vint près de la mer de Galilée. Étant monté sur la montagne, il s'y assit. 30 Et de grandes troupes de gens s'approchèrent de lui, ayant avec eux des boiteux, des aveugles, des sourds-muets, des estropiés et beaucoup d'autres malades. Ils les mirent à ses pieds, et il les guérit; 31 de sorte que la multitude était dans l'admiration, en voyant les muets parler, les estropiés guéris, les boiteux marcher, les aveugles voir, et elle glorifiait le Dieu d'Israël. 32 Cependant Jésus, ayant appelé ses disciples, leur dit: " J'ai compassion de cette foule; car voilà déjà trois jours qu'ils restent près de moi, et ils n'ont rien à manger. Je ne veux pas les renvoyer à jeun, de peur que les forces ne leur manquent en chemin. " 33 Les disciples lui dirent: " Où trouver dans un désert assez de pains pour rassasier une si grande foule? " 34 Jésus leur demanda: " Combien avez-vous de pains? " " Sept, lui dirent-ils, et quelques petits poissons. " 35 Alors il fit asseoir la foule par terre, 36 prit les sept pains et les poissons, et, ayant rendu grâces, il les rompit et les donna à ses disciples, et ceux-ci au peuple. 37 Tous mangèrent et furent rassasiés, et des morceaux qui restaient, on emporta sept corbeilles pleines.`,
   },
   3: {
@@ -42,6 +45,7 @@ const CASES = {
   },
   6: {
     titre: "Marc 1, 1-8",
+    bonus: { titre: "Le savais-tu ? Finances publiques", texte: `La TVA a été inventée en France en 1954 par Maurice Lauré, un haut fonctionnaire. Elle existe aujourd'hui dans la majorité des pays du monde.` },
     texte: `1 Commencement de l'Évangile de Jésus-Christ, Fils de Dieu. 2 Selon ce qui est écrit dans le prophète Isaïe: " Voilà que j'envoie mon messager devant vous, pour vous frayer le chemin. 3 Une voix crie dans le désert: Préparez le chemin du Seigneur, aplanissez ses sentiers. " 4 Jean parut, baptisant dans le désert, et prêchant le baptême de pénitence pour la rémission des péchés. 5 Tout le pays de Judée et tous les habitants de Jérusalem venaient à lui, et, confessant leurs péchés, ils recevaient de lui le baptême dans le fleuve du Jourdain. 6 Or, Jean était vêtu de poils de chameau; il avait autour de ses reins une ceinture de cuir, et se nourrissait de sauterelles et de miel sauvage. Et il prêchait ainsi: 7 " Il vient après moi, celui qui est plus puissant que moi, et je ne suis pas digne de délier, en me baissant, les cordons de sa chaussure. 8 Moi, je vous ai baptisés dans l'eau, mais lui vous baptisera dans le Saint-Esprit. "`,
   },
   7: {
@@ -50,6 +54,7 @@ const CASES = {
   },
   8: {
     titre: "Luc 1, 26-38",
+    bonus: { titre: "Indice n°1 du cadeau de Noël", texte: `Autrefois, j'étais l'étalage d'une boutique.` },
     texte: `26 Au sixième mois, l'ange Gabriel fut envoyé de Dieu dans une ville de Galilée appelée Nazareth, 27 auprès d'une vierge qui était fiancée à un homme de la maison de David, nommé Joseph, et le nom de la vierge était Marie. 28 L'ange étant entré où elle était, lui dit: " Je vous salue, pleine de grâce; le Seigneur est avec vous, vous êtes bénie entre les femmes. " 29 Marie l'ayant aperçu, fut troublée de ses paroles, et elle se demandait ce que pouvait signifier cette salutation. 30 L'ange lui dit: " Ne craignez point, Marie, car vous avez trouvé grâce devant Dieu. 31 Voici que vous concevrez en votre sein, et vous enfanterez un fils, et vous lui donnerez le nom de Jésus. 32 Il sera grand, on l'appellera le Fils du Très-Haut; le Seigneur Dieu lui donnera le trône de David son père; il règnera éternellement sur la maison de Jacob, 33 et son règne n'aura point de fin. " 34 Marie dit à l'ange: " Comment cela se fera-t-il, puisque je ne connais point d'homme? " 35 L'ange lui répondit: " L'Esprit-Saint viendra sur vous, et la vertu du Très-Haut vous couvrira de son ombre. C'est pourquoi l'être saint qui naîtra (de vous) sera appelé Fils de Dieu. 36 Déjà Elisabeth, votre parente, a conçu elle aussi, un fils dans sa vieillesse, et c'est actuellement son sixième mois, à elle que l'on appelle stérile: 37 car rien ne sera impossible à Dieu. " 38 Marie dit alors: " Voici la servante du Seigneur, qu'il me soit fait selon votre parole. " Et l'ange la quitta.`,
   },
   9: {
@@ -58,6 +63,7 @@ const CASES = {
   },
   10: {
     titre: "Matthieu 11, 11-15",
+    bonus: { titre: "Le savais-tu ? Finances publiques", texte: `Au Canada, l'impôt fédéral sur le revenu a été créé en 1917, comme mesure « temporaire » pour payer la Première Guerre mondiale. Il n'a jamais été supprimé.` },
     texte: `11 En vérité, je vous le dis, parmi les enfants des femmes, il n'en a point paru de plus grand que Jean-Baptiste; toutefois le plus petit dans le royaume des cieux est plus grand que lui. 12 Depuis les jours de Jean-Baptiste jusqu'à présent, le royaume des cieux est emporté de force, et les violents s'en emparent. 13 Car tous les Prophètes et la Loi ont prophétisé jusqu'à Jean. 14 Et si vous voulez le comprendre, lui-même est Elie qui doit venir. 15 Que celui qui a des oreilles entende!`,
   },
   11: {
@@ -75,6 +81,7 @@ const CASES = {
   },
   14: {
     titre: "Matthieu 21, 23-27",
+    bonus: { titre: "Le savais-tu ? Finances publiques", texte: `En France, de 1798 à 1926, il existait un impôt sur les portes et fenêtres. Pour payer moins, certains muraient leurs fenêtres, et on en voit encore sur de vieilles maisons.` },
     texte: `23 Étant entré dans le temple, comme il enseignait, les Princes des prêtres et les Anciens s'approchèrent de lui et lui dirent: " De quel droit faites-vous ces choses, et qui vous a donné ce pouvoir? " 24 Jésus leur répondit: " Je vous ferai, moi aussi, une question, et, si vous y répondez, je vous dirai de quel droit je fais ces choses: 25 Le baptême de Jean, d'où était-il? du ciel, ou des hommes? " Mais ils faisaient en eux-mêmes cette réflexion: 26 " Si nous répondons: Du ciel, il nous dira: Pourquoi donc n'avez-vous pas cru en lui? Et si nous répondons: Des hommes, nous avons à craindre le peuple: car tout le monde tient Jean pour un prophète. " 27 Ils répondirent à Jésus: " Nous ne savons. — Et moi, dit Jésus, je ne vous dis pas non plus de quel droit je fais ces choses. "`,
   },
   15: {
@@ -83,10 +90,12 @@ const CASES = {
   },
   16: {
     titre: "Luc 7, 18b-23",
+    bonus: { titre: "Indice n°2 du cadeau de Noël", texte: `En juillet, sur la route, je suis la seule adversaire qu'on affronte complètement seul.` },
     texte: `18 Les disciples de Jean lui ayant rapporté toutes ces choses, 19 il en appela deux, et les envoya vers Jésus pour lui dire: " Etes-vous celui qui doit venir, ou devons-nous en attendre un autre? " 20 Etant donc venus à lui: " Jean-Baptiste, lui dirent-ils, nous a envoyés vers vous pour vous demander: Etes-vous celui qui doit venir, ou devons-nous en attendre un autre? " 21 — A ce moment même, Jésus guérit un grand nombre de personnes affligées par la maladie, les infirmités, ou les esprits malins, et accorda la vue à plusieurs aveugles. — 22 Puis il répondit aux envoyés: " Allez rapporter à Jean ce que vous avez vu et entendu: les aveugles voient, les boiteux marchent, les lépreux sont purifiés, les sourds entendent, les morts ressuscitent, les pauvres sont évangélisés. 23 Heureux celui qui ne se scandalise pas en moi! "`,
   },
   17: {
     titre: "Matthieu 1, 1-17",
+    bonus: { titre: "Le savais-tu ? Finances publiques", texte: `Au Canada, le ministre des Finances achète traditionnellement une paire de chaussures neuves juste avant de présenter le budget.` },
     texte: `1 Généalogie de Jésus-Christ, fils de David, fils d'Abraham. 2 Abraham engendra Isaac; Isaac engendra Jacob; Jacob engendra Juda et ses frères; 3 Juda, de Thamar, engendra Pharès et Zara; Pharès engendra Esron; Esron engendra Aram; 4 Aram engendra Aminadab; Aminadab engendra Naasson; Naasson engendra Salmon; 5 Salmon, de Rahab, engendra Booz; Booz, de Ruth, engendra Obed; Obed engendra Jessé; Jessé engendra le roi David. 6 David engendra Salomon, de celle qui fut la femme d'Urie; 7 Salomon engendra Roboam; Roboam engendra Abias; Abias engendra Asa; 8 Asa engendra Josaphat; Josaphat engendra Joram; Joram engendra Ozias; 9 Ozias engendra Joathan; Joathan engendra Achaz; Achaz engendra Ezéchias; 10 Ezéchias engendra Manassé; Manassé engendra Amon; Amon engendra Josias; 11 Josias engendra Jéchonias et ses frères, au temps de la déportation à Babylone. 12 Et après la déportation à Babylone, Jéchonias engendra Salathiel; Salathiel engendra Zorobabel; 13 Zorobabel engendra Abiud; Abiud engendra Eliacim; Eliacim engendra Azor; 14 Azor engendra Sadoc; Sadoc engendra Achim; Achim engendra Eliud; 15 Eliud engendra Eléazar; Eléazar engendra Mathan; Mathan engendra Jacob; 16 Et Jacob engendra Joseph, l'époux de Marie, de laquelle est né Jésus, qu'on appelle Christ. 17 Il y a donc en tout quatorze générations depuis Abraham jusqu'à David, quatorze générations depuis David jusqu'à la déportation à Babylone, quatorze générations depuis la déportation à Babylone jusqu'au Christ.`,
   },
   18: {
@@ -99,6 +108,7 @@ const CASES = {
   },
   20: {
     titre: "Luc 1, 26-38",
+    bonus: { titre: "Le savais-tu ? Finances publiques", texte: `La Cour des comptes française a été créée par Napoléon en 1807. Elle vérifie encore aujourd'hui comment l'État dépense l'argent public.` },
     texte: `26 Au sixième mois, l'ange Gabriel fut envoyé de Dieu dans une ville de Galilée appelée Nazareth, 27 auprès d'une vierge qui était fiancée à un homme de la maison de David, nommé Joseph, et le nom de la vierge était Marie. 28 L'ange étant entré où elle était, lui dit: " Je vous salue, pleine de grâce; le Seigneur est avec vous, vous êtes bénie entre les femmes. " 29 Marie l'ayant aperçu, fut troublée de ses paroles, et elle se demandait ce que pouvait signifier cette salutation. 30 L'ange lui dit: " Ne craignez point, Marie, car vous avez trouvé grâce devant Dieu. 31 Voici que vous concevrez en votre sein, et vous enfanterez un fils, et vous lui donnerez le nom de Jésus. 32 Il sera grand, on l'appellera le Fils du Très-Haut; le Seigneur Dieu lui donnera le trône de David son père; il règnera éternellement sur la maison de Jacob, 33 et son règne n'aura point de fin. " 34 Marie dit à l'ange: " Comment cela se fera-t-il, puisque je ne connais point d'homme? " 35 L'ange lui répondit: " L'Esprit-Saint viendra sur vous, et la vertu du Très-Haut vous couvrira de son ombre. C'est pourquoi l'être saint qui naîtra (de vous) sera appelé Fils de Dieu. 36 Déjà Elisabeth, votre parente, a conçu elle aussi, un fils dans sa vieillesse, et c'est actuellement son sixième mois, à elle que l'on appelle stérile: 37 car rien ne sera impossible à Dieu. " 38 Marie dit alors: " Voici la servante du Seigneur, qu'il me soit fait selon votre parole. " Et l'ange la quitta.`,
   },
   21: {
@@ -107,10 +117,12 @@ const CASES = {
   },
   22: {
     titre: "Luc 1, 46-56",
+    bonus: { titre: "Le savais-tu ? Finances publiques", texte: `Le droit de consentir à l'impôt est inscrit dans la Déclaration des droits de l'homme de 1789 (article 14) : les citoyens peuvent vérifier si une contribution publique est nécessaire et comment elle est utilisée.` },
     texte: `46 Et Marie dit: " Mon âme glorifie le Seigneur. 47 Et mon esprit tressaille de joie en Dieu, mon Sauveur, 48 Parce qu'il a jeté les yeux sur la bassesse de sa servante. Voici, en effet, que désormais toutes les générations m'appelleront bienheureuse, 49 Parce qu'il a fait en moi de grandes choses, Celui qui est puissant, Et dont le nom est saint, 50 Et dont la miséricorde s'étend d'âge en âge, Sur ceux qui le craignent. 51 Il a déployé la force de son bras; Il a dissipé ceux qui s'enorgueillissaient dans les pensées de leur cœur; 52 Il a renversé de leur trône les potentats, Et il a élevé les petits; 53 Il a comblé de biens les affamés, Et les riches, il les a renvoyés les mains vides. 54 Il a pris soin d'Israël son serviteur, Se ressouvenant de sa miséricorde, 55 (Ainsi qu'il l'avait promis à nos pères) Envers Abraham et sa race, pour toujours. " 56 Marie demeura avec Elisabeth environ trois mois, et s'en retourna chez elle.`,
   },
   23: {
     titre: "Luc 1, 57-66",
+    bonus: { titre: "Indice n°3 du cadeau de Noël", texte: `Il me manque une seule lettre pour hanter le Loch Ness.` },
     texte: `57 Cependant, le temps s'accomplit où Elisabeth devait enfanter, et elle mit au monde un fils. 58 Ses voisins et ses parents, ayant appris que le Seigneur avait signalé en elle sa miséricorde, se réjouissaient avec elle. 59 Le huitième jour, ils vinrent pour circoncire l'enfant, et ils le nommaient Zacharie d'après le nom de son père. 60 Mais sa mère, prenant la parole: " Non, dit-elle, mais il s'appellera Jean. " 61 Ils lui dirent: " Il n'y a personne dans votre famille qui soit appelé de ce nom. " 62 Et ils demandaient par signe à son père comment il voulait qu'on le nommât. 63 S'étant fait apporter une tablette, il écrivit: " Jean est son nom "; et tous furent dans l'étonnement. 64 Au même instant sa bouche s'ouvrit, sa langue se délia; et il parlait, bénissant Dieu. 65 La crainte s'empara de tous les habitants d'alentour, et partout dans les montagnes de la Judée, on racontait toutes ces merveilles. 66 Tous ceux qui en entendirent parler les recueillirent dans leur cœur, et ils disaient: " Que sera donc cet enfant? Car la main du Seigneur était avec lui. "`,
   },
   24: {

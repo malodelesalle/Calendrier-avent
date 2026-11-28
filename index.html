@@ -50,9 +50,19 @@
       <button class="fermer" id="fermer" aria-label="Fermer">×</button>
       <p class="carte-date" id="carte-date"></p>
       <h2 id="carte-titre"></h2>
+      <button class="bonus-raccourci" id="bonus-raccourci" type="button" hidden>Bonus du jour à gratter ↓</button>
       <img id="carte-image" alt="" hidden>
       <p class="carte-texte" id="carte-texte"></p>
       <a class="carte-lien" id="carte-lien" target="_blank" rel="noopener" hidden></a>
+      <section class="bonus" id="bonus" hidden>
+        <p class="bonus-titre" id="bonus-titre">Bonus du jour</p>
+        <div class="ticket">
+          <img class="bonus-image" id="bonus-image" alt="Photo souvenir" hidden>
+          <p class="bonus-texte" id="bonus-texte"></p>
+          <canvas class="grattage" id="grattage" aria-label="Zone à gratter"></canvas>
+        </div>
+        <p class="bonus-aide" id="bonus-aide">Gratte avec ton doigt</p>
+      </section>
     </article>
   </dialog>
 

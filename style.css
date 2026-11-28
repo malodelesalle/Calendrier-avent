@@ -364,3 +364,65 @@ footer .bouton-acces + .bouton-acces { margin-left: 8px; }
   font-weight: 700;
   cursor: pointer;
 }
+
+/* ---------- Bonus du jour à gratter ---------- */
+.bonus-raccourci {
+  display: inline-block;
+  margin: -4px 0 14px;
+  padding: 6px 14px;
+  border: 0;
+  border-radius: 99px;
+  background: var(--or);
+  color: var(--rouge-fonce);
+  font: inherit;
+  font-size: .85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.bonus {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1.5px dashed rgba(142, 22, 32, .3);
+}
+.bonus-titre {
+  margin: 0 0 10px;
+  font-size: .75rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--rouge);
+  font-weight: 700;
+}
+.ticket {
+  position: relative;
+  min-height: 110px;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: inset 0 0 0 2px rgba(216, 168, 65, .6);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.bonus-texte {
+  margin: 0;
+  padding: 20px 18px;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--rouge-fonce);
+}
+.grattage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none; /* le doigt gratte au lieu de faire défiler la page */
+  cursor: crosshair;
+  transition: opacity .5s ease;
+}
+.grattage.disparait { opacity: 0; }
+.bonus-aide { margin: 8px 0 0; font-size: .8rem; opacity: .6; min-height: 1.2em; }
+
+/* Bonus photo */
+.bonus-image { display: block; width: 100%; height: auto; border-radius: 12px; margin: 0; }
+.ticket:has(.bonus-image:not([hidden])) { min-height: 0; }
