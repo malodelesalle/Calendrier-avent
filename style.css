@@ -1,0 +1,303 @@
+:root {
+  --nuit: #0d1b2a;
+  --rouge: #8e1620;
+  --rouge-fonce: #5c0c13;
+  --or: #d8a841;
+  --or-clair: #f3d886;
+  --creme: #f6eedb;
+  --encre: #2b1a12;
+  --rayon: 10px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: radial-gradient(ellipse at 50% 0%, #1f3a5f 0%, #0d1b2a 55%, #070f1c 100%) fixed;
+  color: var(--creme);
+  font-family: "Nunito", system-ui, sans-serif;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#neige { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+.collines { position: fixed; left: 0; bottom: 0; width: 100%; height: 16vh; z-index: 0; pointer-events: none; }
+
+main {
+  position: relative;
+  z-index: 1;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: max(20px, env(safe-area-inset-top)) 14px 48px;
+}
+
+/* ---------- En-tête ---------- */
+header { text-align: center; margin-bottom: 22px; }
+.surtitre { margin: 0; letter-spacing: .25em; text-transform: uppercase; font-size: .75rem; color: var(--or); font-weight: 700; }
+h1 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 800;
+  font-size: clamp(2.1rem, 7vw, 3.6rem);
+  line-height: 1.05;
+  margin: .15em 0 .2em;
+  color: var(--or-clair);
+  text-shadow: 0 2px 0 #7a5a17, 0 8px 30px rgba(243, 216, 134, .25);
+}
+.sous-titre { margin: 0; font-size: 1.05rem; opacity: .9; min-height: 1.5em; }
+
+/* ---------- Plateau (le carton du calendrier) ---------- */
+.plateau {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255,255,255,.06) 0 2px, transparent 3px) 0 0 / 34px 34px,
+    radial-gradient(circle at 70% 60%, rgba(255,255,255,.05) 0 1.5px, transparent 2.5px) 0 0 / 46px 46px,
+    linear-gradient(160deg, #a51c27, var(--rouge) 45%, var(--rouge-fonce));
+  border-radius: 20px;
+  padding: clamp(12px, 2.6vw, 24px);
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, .55),
+    inset 0 0 0 3px var(--or),
+    inset 0 0 0 8px transparent,
+    inset 0 0 0 9px rgba(216, 168, 65, .45);
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: clamp(92px, 26vw, 120px);
+  grid-auto-flow: dense;
+  gap: 10px;
+}
+@media (min-width: 600px) { .grille { grid-template-columns: repeat(5, 1fr); grid-auto-rows: 118px; gap: 12px; } }
+@media (min-width: 900px) { .grille { grid-template-columns: repeat(6, 1fr); grid-auto-rows: 124px; gap: 14px; } }
+
+.taille-large  { grid-column: span 2; }
+.taille-grande { grid-column: span 2; grid-row: span 2; }
+
+/* ---------- Une case ---------- */
+.case {
+  position: relative;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border-radius: var(--rayon);
+  perspective: 1600px;
+  /* Le "creux" derrière la porte */
+  background: radial-gradient(circle at 50% 45%, #3a1410, #1a0806 75%);
+  box-shadow: inset 0 4px 14px rgba(0, 0, 0, .8);
+}
+.case:focus-visible { outline: 3px solid var(--or-clair); outline-offset: 3px; }
+.case.ouverte { z-index: 2; }
+
+.interieur {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border-radius: var(--rayon);
+  font-size: clamp(1.8rem, 7vw, 2.4rem);
+  background: radial-gradient(circle, rgba(243, 216, 134, .28), transparent 70%);
+  opacity: 0;
+  transition: opacity .4s ease .35s;
+}
+.taille-grande .interieur { font-size: 4rem; }
+.ouverte .interieur { opacity: 1; }
+.interieur small {
+  position: absolute; top: 6px; right: 9px;
+  font-family: "Fraunces", serif; font-size: .8rem; color: var(--or); opacity: .8;
+}
+
+.porte {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transform-origin: left center;
+  transition: transform .9s cubic-bezier(.6, .05, .25, 1.15);
+  pointer-events: none;
+}
+.ouverte .porte { transform: rotateY(-100deg); }
+
+.recto, .verso {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--rayon);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.recto {
+  display: grid;
+  place-items: center;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, .28), 0 6px 14px rgba(0, 0, 0, .25);
+}
+/* Le pointillé "pré-découpé" des vrais calendriers en carton */
+.recto::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1.5px dashed rgba(255, 255, 255, .35);
+  border-radius: 6px;
+}
+.verso {
+  transform: rotateY(180deg);
+  background: linear-gradient(90deg, #d9c9a6, #efe3c8);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .1);
+}
+
+.numero {
+  position: relative;
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 800;
+  font-size: clamp(1.9rem, 8vw, 2.6rem);
+  line-height: 1;
+  text-shadow: 0 2px 0 rgba(0, 0, 0, .25);
+}
+.taille-grande .numero { font-size: clamp(4rem, 18vw, 5.5rem); }
+
+/* Thèmes des portes */
+.t0 .recto { background: repeating-linear-gradient(45deg, #b8242f 0 10px, #a71f29 10px 20px); color: var(--or-clair); }
+.t1 .recto { background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.12) 0 2px, transparent 3px) 0 0 / 18px 18px, #1e5c3a; color: var(--creme); }
+.t2 .recto { background: radial-gradient(circle at 50% 50%, rgba(142,22,32,.10) 0 2px, transparent 3px) 0 0 / 16px 16px, var(--creme); color: var(--rouge); }
+.t2 .recto::before { border-color: rgba(142, 22, 32, .35); }
+.t3 .recto { background: linear-gradient(160deg, #24426b, #172c4a); color: var(--or-clair); }
+.t4 .recto { background: linear-gradient(160deg, #e7c065, #c99a32); color: var(--rouge-fonce); }
+.t4 .recto::before { border-color: rgba(92, 12, 19, .35); }
+
+/* Case du jour : elle brille */
+.aujourdhui:not(.ouverte) .recto { animation: lueur 2.2s ease-in-out infinite; }
+@keyframes lueur {
+  0%, 100% { box-shadow: 0 0 0 2px var(--or-clair), 0 0 10px 2px rgba(243, 216, 134, .35); }
+  50%      { box-shadow: 0 0 0 3px var(--or-clair), 0 0 26px 8px rgba(243, 216, 134, .7); }
+}
+
+/* Case pas encore disponible : elle refuse de s'ouvrir */
+.secoue { animation: secoue .45s ease; }
+@keyframes secoue {
+  0%, 100% { transform: translateX(0) rotate(0); }
+  20% { transform: translateX(-6px) rotate(-2deg); }
+  40% { transform: translateX(6px) rotate(2deg); }
+  60% { transform: translateX(-4px) rotate(-1deg); }
+  80% { transform: translateX(3px); }
+}
+
+/* Étincelles à l'ouverture */
+.etincelle {
+  position: fixed;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--or-clair);
+  box-shadow: 0 0 8px var(--or-clair);
+  pointer-events: none;
+  z-index: 50;
+  animation: eclat .8s ease-out forwards;
+}
+@keyframes eclat {
+  from { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+  to   { transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(.2); opacity: 0; }
+}
+
+/* ---------- Pied de page ---------- */
+footer { margin-top: 22px; text-align: center; }
+.progression { width: min(320px, 80%); height: 8px; margin: 0 auto 8px; background: rgba(255,255,255,.12); border-radius: 99px; overflow: hidden; }
+.progression-barre { height: 100%; width: 0; background: linear-gradient(90deg, var(--or), var(--or-clair)); border-radius: 99px; transition: width .6s ease; }
+footer p { margin: 0; font-size: .9rem; opacity: .8; }
+
+/* ---------- Toast ---------- */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: max(24px, env(safe-area-inset-bottom));
+  transform: translate(-50%, 30px);
+  max-width: calc(100% - 32px);
+  padding: 12px 18px;
+  background: rgba(13, 27, 42, .95);
+  border: 1px solid rgba(243, 216, 134, .4);
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .4);
+  font-weight: 600;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .25s, transform .25s;
+  z-index: 60;
+}
+.toast.visible { opacity: 1; transform: translate(-50%, 0); }
+
+/* ---------- Fenêtre de contenu ---------- */
+dialog {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  max-width: min(440px, calc(100% - 28px));
+  width: 100%;
+}
+dialog::backdrop { background: rgba(5, 10, 20, .65); backdrop-filter: blur(4px); }
+dialog[open] .carte { animation: apparait .45s cubic-bezier(.2, 1.3, .4, 1); }
+@keyframes apparait { from { transform: scale(.85) translateY(20px); opacity: 0; } }
+
+.carte {
+  position: relative;
+  background: var(--creme);
+  color: var(--encre);
+  border-radius: 20px;
+  padding: 30px 24px 26px;
+  text-align: center;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, .5), inset 0 0 0 3px var(--or), inset 0 0 0 7px var(--creme), inset 0 0 0 8px rgba(216, 168, 65, .5);
+}
+.fermer {
+  position: absolute; top: 10px; right: 12px;
+  width: 38px; height: 38px;
+  border: 0; border-radius: 50%;
+  background: rgba(43, 26, 18, .08);
+  color: var(--encre);
+  font-size: 1.6rem; line-height: 1;
+  cursor: pointer;
+}
+.carte-date { margin: 0; font-size: .75rem; letter-spacing: .2em; text-transform: uppercase; color: var(--rouge); font-weight: 700; }
+.carte-icone { font-size: 3.4rem; margin: 8px 0 2px; }
+.carte h2 { font-family: "Fraunces", Georgia, serif; font-size: 1.7rem; margin: 0 0 12px; color: var(--rouge-fonce); }
+.carte img { display: block; width: 100%; border-radius: 12px; margin: 0 0 14px; }
+.carte-texte { margin: 0; line-height: 1.55; white-space: pre-line; }
+.carte-lien {
+  display: inline-block; margin-top: 18px; padding: 11px 20px;
+  background: var(--rouge); color: var(--creme);
+  border-radius: 99px; text-decoration: none; font-weight: 700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .porte { transition-duration: .01s; }
+  .aujourdhui:not(.ouverte) .recto { animation: none; box-shadow: 0 0 0 3px var(--or-clair); }
+}
+
+/* ---------- Accès à toutes les cases ---------- */
+.bouton-acces {
+  margin-top: 14px;
+  padding: 9px 16px;
+  border: 1px solid rgba(243, 216, 134, .35);
+  border-radius: 99px;
+  background: rgba(13, 27, 42, .6);
+  color: var(--creme);
+  font: inherit;
+  font-size: .85rem;
+  opacity: .75;
+  cursor: pointer;
+}
+.bouton-acces:hover, .bouton-acces:focus-visible { opacity: 1; outline: 2px solid var(--or-clair); outline-offset: 2px; }
+.carte-code input {
+  display: block;
+  width: min(220px, 100%);
+  margin: 18px auto 0;
+  padding: 12px 14px;
+  border: 2px solid rgba(142, 22, 32, .3);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--encre);
+  font: inherit;
+  font-size: 1.3rem;
+  letter-spacing: .3em;
+  text-align: center;
+}
+.carte-code input:focus { outline: none; border-color: var(--rouge); }
+.carte-code .carte-lien { border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+.erreur { margin: 10px 0 0; color: var(--rouge); font-weight: 700; font-size: .9rem; }
