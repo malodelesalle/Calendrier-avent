@@ -39,6 +39,7 @@
       <div class="progression" aria-hidden="true"><div class="progression-barre" id="barre"></div></div>
       <p id="progression-texte"></p>
       <button class="bouton-acces" id="bouton-acces" type="button">Accès à toutes les cases</button>
+      <button class="bouton-acces" id="bouton-refermer" type="button">Refermer toutes les cases</button>
     </footer>
   </main>
 
@@ -64,6 +65,17 @@
       <p class="erreur" id="erreur-code" hidden>Code incorrect, réessaie.</p>
       <button class="carte-lien" type="submit">Débloquer</button>
     </form>
+  </dialog>
+
+  <dialog id="fenetre-refermer">
+    <div class="carte carte-code">
+      <h2>Refermer toutes les cases ?</h2>
+      <p class="carte-texte carte-centre">Toutes les portes seront refermées. Les cases déjà passées pourront être rouvertes.</p>
+      <div class="boutons-choix">
+        <button class="bouton-secondaire" id="annuler-refermer" type="button">Annuler</button>
+        <button class="carte-lien" id="confirmer-refermer" type="button">Refermer</button>
+      </div>
+    </div>
   </dialog>
 
   <script src="contenu.js"></script>

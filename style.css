@@ -348,3 +348,19 @@ dialog { max-height: calc(100dvh - 32px); overflow: visible; }
   text-shadow: 0 0 18px rgba(243, 216, 134, .45);
 }
 .carte h2 { margin-top: 6px; }
+
+/* ---------- Refermer toutes les cases ---------- */
+footer .bouton-acces + .bouton-acces { margin-left: 8px; }
+.carte-centre { text-align: center; font-family: inherit; }
+.boutons-choix { display: flex; justify-content: center; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+.boutons-choix .carte-lien { margin-top: 0; border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+.bouton-secondaire {
+  padding: 11px 20px;
+  border: 2px solid rgba(43, 26, 18, .2);
+  border-radius: 99px;
+  background: transparent;
+  color: var(--encre);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}

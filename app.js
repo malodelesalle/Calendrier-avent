@@ -197,6 +197,24 @@
     }
   }
 
+  /* ---------- Refermer toutes les cases ---------- */
+  const fenetreRefermer = document.getElementById("fenetre-refermer");
+  document.getElementById("bouton-refermer").addEventListener("click", () => {
+    if (ouvertes.size === 0) return toast("Toutes les cases sont déjà fermées");
+    fenetreRefermer.showModal(); // on demande confirmation avant de tout refermer
+  });
+  document.getElementById("annuler-refermer").addEventListener("click", () => fenetreRefermer.close());
+  fenetreRefermer.addEventListener("click", (e) => { if (e.target === fenetreRefermer) fenetreRefermer.close(); });
+  document.getElementById("confirmer-refermer").addEventListener("click", () => {
+    ouvertes.clear();  // on oublie la liste des cases ouvertes...
+    sauver();          // ...aussi dans la mémoire du téléphone
+    document.querySelectorAll(".case.ouverte").forEach((c) => c.classList.remove("ouverte")); // les portes se referment
+    majProgression();
+    majCompteARebours();
+    fenetreRefermer.close();
+    toast("Toutes les cases sont refermées");
+  });
+
   /* ---------- Textes d'état ---------- */
   document.getElementById("annee").textContent = ANNEE;
 
