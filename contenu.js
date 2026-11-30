@@ -21,6 +21,7 @@ const ANNEE = 2026;
 const CASES = {
   1: {
     titre: "Luc 10, 21-24",
+    bonus: { titre: "Pensée du jour", texte: `Qu'est-ce que je reproche aux autres et que je fais moi aussi ? (Matthieu 7, 3)` },
     texte: `21 Au même moment, il tressaillit de joie sous l'action de l'Esprit-Saint, et il dit: " Je vous bénis, ô Père, Seigneur du ciel et de la terre, de ce que vous avez caché ces choses aux sages et aux prudents, et les avez révélées aux petits enfants. Oui, je vous bénis, ô Père, de ce qu'il vous a plu ainsi. 22 Toutes choses m'ont été données par mon Père; et personne ne sait ce qu'est le Fils, si ce n'est le Père, et ce qu'est le Père, si ce n'est le Fils, et celui à qui le Fils veut bien le révéler. " 23 Et se tournant vers ses disciples, il leur dit en particulier: " Heureux les yeux qui voient ce que vous voyez! 24 Car, je vous le dis, beaucoup de prophètes et de rois ont désiré voir ce que vous voyez, et ne l'ont pas vu, entendre ce que vous entendez, et ne l'ont pas entendu. "`,
   },
   2: {
@@ -30,15 +31,18 @@ const CASES = {
   },
   3: {
     titre: "Matthieu 7, 21.24-27",
+    bonus: { titre: "Pensée du jour", texte: `Qu'est-ce que Dieu voit en moi que les autres ne voient pas ? (1 Samuel 16, 7)` },
     texte: `21 Ce ne sont pas tous ceux qui me disent: Seigneur, Seigneur, qui entreront dans le royaume des cieux, mais bien celui qui fait la volonté de mon Père qui est dans les cieux.
 24 Tout homme donc qui entend ces paroles que je viens de dire, et les met en pratique, sera comparé à un homme sage, qui a bâti sa maison sur la pierre. 25 La pluie est tombée, les torrents sont venus, les vents ont soufflé et se sont déchaînés contre cette maison, et elle n'a pas été renversée, car elle était fondée sur la pierre. 26 Mais quiconque entend ces paroles que je dis, et ne les met pas en pratique, sera semblable à un insensé qui a bâti sa maison sur le sable. 27 La pluie est tombée, les torrents sont venus, les vents ont soufflé et ont battu cette maison, et elle a été renversée, et grande a été sa ruine. "`,
   },
   4: {
     titre: "Matthieu 9, 27-31",
+    bonus: { titre: "Le savais-tu ? Finances publiques", texte: `Le mot « fisc » vient du latin fiscus, qui voulait dire « panier » ou « corbeille ». Les Romains y rangeaient l'argent, puis le mot a fini par désigner le trésor de l'empereur.` },
     texte: `27 Comme Jésus poursuivait sa route, deux aveugles se mirent à le suivre, en disant à haute voix: " Fils de David, ayez pitié de nous. " 28 Lorsqu'il fut entré dans la maison, les aveugles s'approchèrent de lui, et Jésus leur dit: " Croyez-vous que je puisse faire cela? " Ils lui dirent: " Oui, Seigneur. " 29 Alors il toucha leurs yeux en disant: " Qu'il vous soit fait selon votre foi. " 30 Aussitôt leurs yeux furent ouverts, et Jésus leur dit d'un ton sévère: " Prenez garde que personne ne le sache. " 31 Mais, s'en étant allés, ils publièrent ses louanges dans tout le pays.`,
   },
   5: {
     titre: "Matthieu 9, 35 – 10, 1.5a.6-8",
+    bonus: { titre: "Pensée du jour", texte: `Est-ce qu'il y a une pensée que j'ai du mal à regarder en face ? (Psaume 139 (138), 23)` },
     texte: `35 Et Jésus parcourait toutes les villes et les bourgades, enseignant dans les synagogues, prêchant l'Évangile du royaume, et guérissant toute maladie et toute infirmité. 36 Or, en voyant cette multitude d'hommes, il fut ému de compassion pour eux, parce qu'ils étaient harassés et abattus, comme des brebis sans pasteur. 37 Alors il dit à ses disciples: " La moisson est grande, mais les ouvriers sont en petit nombre. 38 Priez donc le maître de la moisson d'envoyer des ouvriers à sa moisson. "
 1 Puis, ayant appelé ses douze disciples, il leur donna pouvoir sur les esprits impurs, afin de les chasser et de guérir toute maladie et toute infirmité.
 5 Tels sont les douze que Jésus envoya, après leur avoir donné ses instructions: 6 Allez plutôt aux brebis perdues de la maison d'Israël. 7 Partout, sur votre chemin, annoncez que le royaume des cieux est proche. 8 Guérissez les malades, ressuscitez les morts, purifiez les lépreux, chassez les démons: vous avez reçu gratuitement, donnez gratuitement.`,
@@ -50,6 +54,7 @@ const CASES = {
   },
   7: {
     titre: "Luc 5, 17-26",
+    bonus: { titre: "Pensée du jour", texte: `Entre la justice, la miséricorde et l'humilité, laquelle est la plus difficile pour moi en ce moment ? (Michée 6, 8)` },
     texte: `17 Un jour qu'il enseignait, il y avait là, assis autour de lui, des Pharisiens et des docteurs de la Loi, venus de tous les villages de la Galilée, ainsi que de la Judée et de Jérusalem, et la puissance du Seigneur se manifestait par des guérisons. 18 Et voilà que des gens, portant sur un lit un homme paralysé, cherchaient à le faire entrer et à le mettre devant lui. 19 Et n'en trouvant pas le moyen à cause de la foule, ils montèrent sur le toit et, à travers les tuiles, descendirent le malade avec sa couchette au milieu de tous, devant Jésus. 20 Voyant leur foi, il dit: " Homme, tes péchés te sont remis. " 21 Alors les Scribes et les Pharisiens se mirent à raisonner et à dire: " Qui est celui-ci qui profère des blasphèmes? Qui peut remettre les péchés, si ce n'est Dieu seul? " 22 Jésus, connaissant leurs pensées, prit la parole et leur dit: " Quelles pensées avez-vous en vos cœurs? 23 Lequel est le plus facile de dire: Tes péchés te sont remis, ou de dire: Lève-toi et marche? 24 Or, afin que vous sachiez que le Fils de l'homme a sur la terre le pouvoir de remettre les péchés: Je te le commande, dit-il au paralytique, lève-toi, prends ta couchette et va dans ta maison. " 25 A l'instant, celui-ci se leva devant eux, prit le lit sur lequel il était couché, et s'en alla dans sa maison en glorifiant Dieu. 26 Et tous étaient frappés de stupeur; ils glorifiaient Dieu, et, remplis de crainte, ils disaient: " Nous avons vu aujourd'hui des choses merveilleuses. "`,
   },
   8: {
@@ -59,6 +64,7 @@ const CASES = {
   },
   9: {
     titre: "Matthieu 11, 28-30",
+    bonus: { titre: "Pensée du jour", texte: `À quoi est-ce que je consacre le plus de temps et d'énergie ? (Matthieu 6, 21)` },
     texte: `28 Venez à moi, vous tous qui êtes fatigués et ployez sous le fardeau, et je vous soulagerai. 29 Prenez sur vous mon joug, et recevez mes leçons, car je suis doux et humble de cœur; et vous trouverez le repos de vos âmes. 30 Car mon joug est doux et mon fardeau léger.`,
   },
   10: {
@@ -68,14 +74,17 @@ const CASES = {
   },
   11: {
     titre: "Matthieu 11, 16-19",
+    bonus: { titre: "Pensée du jour", texte: `Qu'est-ce que j'aimerais voir changer en moi ? (Psaume 51 (50), 12)` },
     texte: `16 A qui comparerai-je cette génération? Elle ressemble à des enfants assis dans la place publique, et qui crient à leurs compagnons: 17 Nous avons joué de la flûte, et vous n'avez point dansé; nous avons chanté une lamentation, et vous n'avez point frappé votre poitrine. 18 Jean est venu ne mangeant ni ne buvant, et ils disent: Il est possédé du démon; 19 le Fils de l'homme est venu mangeant et buvant, et ils disent: C'est un homme de bonne chère et un buveur de vin, un ami des publicains et des gens de mauvaise vie. Mais la Sagesse a été justifiée par ses enfants.`,
   },
   12: {
     titre: "Matthieu 17, 10-13",
+    bonus: { titre: "Le savais-tu ? Finances publiques", texte: `L'expression « L'argent n'a pas d'odeur » vient d'un impôt sur l'urine. L'empereur romain Vespasien taxait l'urine collectée dans les latrines publiques, car elle servait aux teinturiers. Quand son fils s'en est moqué, il lui a fait sentir une pièce en disant qu'elle ne sentait rien. C'est aussi pour cela que les urinoirs publics s'appellent des « vespasiennes ».` },
     texte: `10 Ses disciples l'interrogèrent alors, et lui dirent: " Pourquoi donc les Scribes disent-ils qu'il faut qu'Elie vienne auparavant? " 11 Il leur répondit: " Elie doit venir, en effet, et rétablir toutes choses. 12 Mais je vous le dis, Elie est déjà venu; ils ne l'ont pas connu, et ils l'ont traité comme ils ont voulu: ils feront souffrir de même le Fils de l'homme. " 13 Les disciples comprirent alors qu'il leur avait parlé de Jean-Baptiste.`,
   },
   13: {
     titre: "Jean 1, 6-8.19-28",
+    bonus: { titre: "Pensée du jour", texte: `Quand ai-je pris un vrai moment de silence pour la dernière fois ? (Psaume 46 (45), 11)` },
     texte: `6 Il y eut un homme, envoyé de Dieu; son nom était Jean. 7 Celui-ci vint en témoignage, pour rendre témoignage à la lumière, afin que tous crussent par lui: 8 non que celui-ci fût la lumière, mais il avait à rendre témoignage à la lumière.
 19 Et voici le témoignage que rendit Jean, lorsque les Juifs envoyèrent de Jérusalem des prêtres et des lévites pour lui demander: " Qui êtes-vous? " 20 Il déclara, et ne le nia point; il déclara: " Je ne suis point le Christ. " 21 Et ils lui demandèrent: " Quoi donc! Etes-vous Elie? " Il dit: " Je ne le suis point — Etes-vous le prophète? " Il répondit: " Non. — 22 Qui êtes-vous donc, lui dirent-ils, afin que nous donnions une réponse à ceux qui nous ont envoyés. Que dites-vous de vous-même? " 23 Il répondit: " Je suis la voix de celui qui crie dans le désert: Aplanissez le chemin du Seigneur, comme l'a dit le prophète Isaïe. " 24 Or ceux qu'on lui avait envoyés étaient des Pharisiens. 25 Et ils l'interrogèrent, et lui dirent: " Pourquoi donc baptisez-vous, si vous n'êtes ni le Christ, ni Elie, ni le Prophète? " 26 Jean leur répondit: " Moi je baptise dans l'eau; mais au milieu de vous il y a quelqu'un que vous ne connaissez pas, 27 c'est celui qui vient après moi; je ne suis pas digne de délier la courroie de sa chaussure. " 28 Cela se passait à Béthanie, au delà du Jourdain, où Jean baptisait.`,
   },
@@ -86,6 +95,7 @@ const CASES = {
   },
   15: {
     titre: "Matthieu 21, 28-32",
+    bonus: { titre: "Pensée du jour", texte: `Qu'est-ce que je cherche vraiment quand je me sens agité ou insatisfait ? (saint Augustin, Confessions)` },
     texte: `28 " Mais que vous en semble? Un homme avait deux fils; s'adressant au premier, il lui dit: Mon fils, va travailler aujourd'hui à ma vigne. 29 Celui-ci répondit: Je ne veux pas; mais ensuite, touché de repentir, il y alla. 30 Puis, s'adressant à l'autre, il lui fit le même commandement. Celui-ci répondit: J'y vais, seigneur; et il n'y alla point. 31 Lequel des deux a fait la volonté de son père? — Le premier, " lui dirent-ils. Alors Jésus: " Je vous le dis en vérité, les publicains et les courtisanes vous devancent dans le royaume de Dieu. 32 Car Jean est venu à vous dans la voie de la justice, et vous n'avez pas cru en lui; mais les publicains et les courtisanes ont cru en lui, et vous, qui avez vu cela, vous ne vous êtes pas encore repentis pour croire en lui.`,
   },
   16: {
@@ -100,10 +110,12 @@ const CASES = {
   },
   18: {
     titre: "Matthieu 1, 18-24",
+    bonus: { titre: "Le savais-tu ? Finances publiques", texte: `Le premier impôt sur le revenu d'un grand pays moderne a été créé en Grande-Bretagne en 1799, pour payer la guerre contre la France révolutionnaire. Le Premier ministre William Pitt l'avait présenté comme provisoire. Il a été supprimé en 1816, puis rétabli en 1842, et il existe toujours.` },
     texte: `18 Or la naissance de Jésus-Christ arriva ainsi. Marie, sa mère, étant fiancée à Joseph, il se trouva, avant qu'ils eussent habité ensemble, qu'elle avait conçu par la vertu du Saint-Esprit. 19 Joseph, son mari, qui était un homme juste, ne voulant pas la diffamer, résolut de la renvoyer secrètement. 20 Comme il était dans cette pensée, voici qu'un ange du Seigneur lui apparut en songe, et lui dit: " Joseph, fils de David, ne craint point de prendre avec toi Marie ton épouse, car ce qui est formé en elle est l'ouvrage du Saint-Esprit. 21 Et elle enfantera un fils, et tu lui donneras le nom de Jésus; car il sauvera son peuple de ses péchés. " 22 Or tout cela arriva afin que fût accompli ce qu'avait dit le Seigneur par le prophète: 23 " Voici que la Vierge concevra et enfantera un fils; et on le nommera Emmanuel, " c'est à dire Dieu avec nous. 24 Réveillé de son sommeil, Joseph fit ce que l'ange du Seigneur lui avait commandé: il prit avec lui Marie son épouse.`,
   },
   19: {
     titre: "Luc 1, 5-25",
+    bonus: { titre: "Pensée du jour", texte: `Qu'est-ce que j'ai donné de moi-même aujourd'hui ? (sainte Thérèse de Lisieux)` },
     texte: `5 Aux jours d'Hérode, roi de Judée, il y avait un prêtre, nommé Zacharie, de la classe d'Abia; et sa femme, qui était une des filles d'Aaron, s'appelait Elisabeth. 6 Tous deux étaient justes devant Dieu, marchant dans tous les commandements et ordonnances du Seigneur, d'une manière irréprochable. 7 Ils n'avaient point d'enfants, parce qu'Elisabeth était stérile, et ils étaient l'un et l'autre avancés en âge. 8 Or, pendant que Zacharie s'acquittait devant Dieu des fonctions sacerdotales, dans l'ordre de sa classe, 9 il fut désigné par le sort, selon la coutume observée par les prêtres, pour entrer dans le sanctuaire du Seigneur et y offrir l'encens. 10 Et toute la multitude du peuple était dehors en prière à l'heure de l'encens. 11 Mais un ange du Seigneur lui apparut, debout à droite de l'autel de l'encens. 12 Zacharie, en le voyant, fut troublé, et la crainte le saisit. 13 Mais l'ange lui dit: " Ne crains point, Zacharie, car ta prière a été exaucée; ta femme Elisabeth te donnera un fils que tu appelleras Jean. 14 Il sera pour toi un sujet de joie et d'allégresse, et beaucoup se réjouiront de sa naissance; 15 car il sera grand devant le Seigneur. Il ne boira ni vin, ni rien qui enivre, car il sera rempli de l'Esprit-Saint dès le sein de sa mère. 16 Il convertira beaucoup d'enfants d'Israël au Seigneur leur Dieu; 17 et lui-même marchera devant lui, dans l'esprit et la puissance d'Elie, pour ramener les cœurs des pères vers les enfants, et les indociles à la sagesse des justes, afin de préparer au Seigneur un peuple parfait. " 18 Zacharie dit à l'ange: " A quoi reconnaîtrai-je que cela sera? Car je suis vieux, et ma femme est avancée en âge. " 19 L'ange lui répondit: " Je suis Gabriel, qui me tiens devant Dieu; j'ai été envoyé pour te parler et t'annoncer cette heureuse nouvelle. 20 Et voici que tu seras muet et ne pourras parler jusqu'au jour où ces choses arriveront, parce que tu n'as pas cru à mes paroles, qui s'accompliront en leur temps. " 21 Cependant le peuple attendait Zacharie, et il s'étonnait qu'il demeurât si longtemps dans le sanctuaire. 22 Mais étant sorti, il ne pouvait leur parler, et ils comprirent qu'il avait eu une vision dans le sanctuaire, ce qu'il leur faisait entendre par signes; et il resta muet. 23 Quand les jours de son ministère furent accomplis, il s'en alla en sa maison. 24 Quelque temps après, Elisabeth, sa femme, conçut, et elle se tint cachée pendant cinq mois, disant: 25 " C'est une grâce que le Seigneur m'a faite, au jour où il m'a regardée pour ôter mon opprobre parmi les hommes. "`,
   },
   20: {
@@ -113,6 +125,7 @@ const CASES = {
   },
   21: {
     titre: "Luc 1, 39-45",
+    bonus: { titre: "Pensée du jour", texte: `Est-ce que je me compare trop aux autres ? (saint François de Sales)` },
     texte: `39 En ces jours-là, Marie se levant, s'en alla en hâte au pays des montagnes, en une ville de Juda. 40 Et elle entra dans la maison de Zacharie, et salua Elisabeth. 41 Or, dès qu'Elisabeth eut entendu la salutation de Marie, l'enfant tressaillit dans son sein, et elle fut remplie du Saint-Esprit. 42 Et élevant la voix, elle s'écria: " Vous êtes bénie entre les femmes, et le fruit de vos entrailles est béni. 43 Et d'où m'est-il donné que la mère de mon Seigneur vienne à moi? 44 Car votre voix, lorsque vous m'avez saluée, n'a pas plus tôt frappé mes oreilles, que mon enfant a tressailli de joie dans mon sein. 45 Heureuse celle qui a cru! car elles seront accomplies les choses qui lui ont été dites de la part du Seigneur! "`,
   },
   22: {

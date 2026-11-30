@@ -147,7 +147,11 @@
     etincelles(el);
     majProgression();
     majCompteARebours();
-    setTimeout(() => afficher(n), 750);
+    if (n === 24 && typeof animationNoel === "function") {
+      setTimeout(() => animationNoel(() => afficher(n)), 600); // grande animation de Noël
+    } else {
+      setTimeout(() => afficher(n), 750);
+    }
   }
 
   // Protège le texte (pour qu'il ne soit pas lu comme du code HTML),
@@ -160,7 +164,7 @@
   const fenetre = document.getElementById("fenetre");
   function afficher(n) {
     const c = contenu(n);
-    document.getElementById("carte-date").textContent = `${n === 1 ? "1er" : n} décembre`;
+    document.getElementById("carte-date").textContent = `Évangile du ${n === 1 ? "1er" : n} décembre`;
     document.getElementById("carte-titre").textContent = c.titre || "";
     document.getElementById("carte-texte").innerHTML = mettreEnForme(c.texte || "");
     document.querySelector("#fenetre .carte").scrollTop = 0; // on repart du haut du texte
